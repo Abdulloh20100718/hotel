@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontaktlar - Student Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+     Navigation 
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Student Hotel</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" data-lang="nav-home">Bosh sahifa</a></li>
+                <li><a href="rooms.html" data-lang="nav-rooms">Xonalar</a></li>
+                <li><a href="services.html" data-lang="nav-services">Xizmatlar</a></li>
+                <li><a href="about.html" data-lang="nav-about">Biz haqimizda</a></li>
+                <li><a href="contact.html" class="active" data-lang="nav-contact">Kontaktlar</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <select id="language-selector" class="language-select">
+                    <option value="uz">O'zbekcha</option>
+                    <option value="ru">Русский</option>
+                    <option value="en">English</option>
+                </select>
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="cta-button" data-lang="book-now">Joy band qilish</button>
+                <button class="login-btn" data-lang="login">Kirish</button>
+            </div>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+     Contact Section 
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-lang="contact-title">Biz bilan bog'laning</h2>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-lang="contact-phone">Telefon</h4>
+                            <p>+998 90 123 45 67</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-lang="contact-email">Email</h4>
+                            <p>info@studenthotel.uz</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-lang="contact-address">Manzil</h4>
+                            <p data-lang="address">Toshkent sh., Yunusobod tumani, Amir Temur ko'chasi 108</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link telegram">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-link whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required>
+                            <label for="name" data-lang="form-name">Ismingiz</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" required>
+                            <label for="email" data-lang="form-email">Email</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" required>
+                            <label for="phone" data-lang="form-phone">Telefon</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" required></textarea>
+                            <label for="message" data-lang="form-message">Xabar</label>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn" data-lang="form-submit">Xabar yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Chat Widget 
+    <div id="chat-widget" class="chat-widget">
+        <div class="chat-toggle" id="chat-toggle">
+            <i class="fas fa-comments"></i>
+        </div>
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <h4 data-lang="chat-title">Onlayn yordam</h4>
+                <button class="chat-close" id="chat-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message">
+                    <span data-lang="chat-welcome">Salom! Sizga qanday yordam bera olaman?</span>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chat-input-field" placeholder="Xabar yozing...">
+                <button id="chat-send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

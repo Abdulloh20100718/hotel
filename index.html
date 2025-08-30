@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Hotel - Talabalar uchun zamonaviy mehmonxona</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span class="logo-text">Student Hotel</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-lang="nav-home">Bosh sahifa</a></li>
+                <li><a href="#rooms" class="nav-link" data-lang="nav-rooms">Xonalar</a></li>
+                <li><a href="#services" class="nav-link" data-lang="nav-services">Xizmatlar</a></li>
+                <li><a href="#about" class="nav-link" data-lang="nav-about">Biz haqimizda</a></li>
+                <li><a href="#contact" class="nav-link" data-lang="nav-contact">Kontaktlar</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <select id="language-selector" class="language-select">
+                    <option value="uz">O'zbekcha</option>
+                    <option value="ru">Русский</option>
+                    <option value="en">English</option>
+                </select>
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="premium-booking-btn" data-lang="book-now">
+                    <span class="btn-text">Joy band qilish</span>
+                    <span class="btn-icon"><i class="fas fa-calendar-check"></i></span>
+                    <div class="btn-shine"></div>
+                </button>
+            </div>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Enhanced hero section with side layout -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <!-- Enhanced hero title with side layout -->
+                <div class="hero-title-container">
+                    <h1 class="hero-title" data-lang="hero-title">Talabalar uchun zamonaviy mehmonxona</h1>
+                    <div class="title-accent"></div>
+                </div>
+                <p class="hero-subtitle" data-lang="hero-subtitle">Arzon narx, qulay sharoit va barcha qulayliklar bir joyda</p>
+                
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <span data-lang="feature-wifi">Tezkor Wi-Fi</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <span data-lang="feature-kitchen">Oshxona</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <span data-lang="feature-library">Kutubxona</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <span data-lang="feature-gym">Sport zali</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="image-container">
+                    <img src="student hotel.webp" alt="Student Hotel">
+                    <div class="image-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Added all sections from separate pages into single page -->
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms">
+        <div class="container">
+            <h2 class="section-title" data-lang="rooms-title">Xonalar</h2>
+            
+            <div class="room-filters">
+                <div class="filter-group">
+                    <label data-lang="filter-type">Xona turi:</label>
+                    <select id="room-type-filter">
+                        <option value="all" data-lang="filter-all">Barchasi</option>
+                        <option value="single" data-lang="filter-single">1 kishilik</option>
+                        <option value="double" data-lang="filter-double">2 kishilik</option>
+                        <option value="triple" data-lang="filter-triple">3 kishilik</option>
+                        <option value="group" data-lang="filter-group">Guruh uchun</option>
+                        <option value="studio" data-lang="filter-studio">Studio</option>
+                        <option value="vip" data-lang="filter-vip">VIP Suite</option>
+                        <option value="penthouse" data-lang="filter-penthouse">Penthouse</option>
+                        <option value="executive" data-lang="filter-executive">Executive Suite</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label data-lang="filter-price">Narx oralig'i:</label>
+                    <input type="range" id="price-range" min="100000" max="3000000" value="500000">
+                    <span id="price-display">500,000 so'm</span>
+                </div>
+            </div>
+
+            <div class="rooms-grid" id="rooms-grid">
+                <!-- All room cards -->
+                <div class="room-card" data-type="single" data-price="150000">
+                    <div class="room-image">
+                        <img src="1 kishilik.webp" alt="1 kishilik xona">
+                        <div class="room-badge" data-lang="room-single">1 kishilik</div>
+                    </div>
+                    <div class="room-info">
+                        <h3 data-lang="single-room-title">Standart 1 kishilik xona</h3>
+                        <p class="room-price">150,000 <span data-lang="currency">so'm/oy</span></p>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-bed"></i> <span data-lang="amenity-bed">Yotoq</span></li>
+                            <li><i class="fas fa-desk"></i> <span data-lang="amenity-desk">Ish stoli</span></li>
+                            <li><i class="fas fa-wifi"></i> <span data-lang="amenity-wifi">Wi-Fi</span></li>
+                            <li><i class="fas fa-snowflake"></i> <span data-lang="amenity-ac">Konditsioner</span></li>
+                        </ul>
+                        <button class="book-room-btn" data-lang="book-room">Band qilish</button>
+                    </div>
+                </div>
+
+                <div class="room-card" data-type="single" data-price="200000">
+                    <div class="room-image">
+                        <img src="premium.jpg" alt="Premium 1 kishilik xona">
+                        <div class="room-badge premium-badge" data-lang="room-single">Premium</div>
+                    </div>
+                    <div class="room-info">
+                        <h3 data-lang="premium-single-title">Premium 1 kishilik xona</h3>
+                        <p class="room-price">200,000 <span data-lang="currency">so'm/oy</span></p>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-bed"></i> <span data-lang="amenity-bed">Katta yotoq</span></li>
+                            <li><i class="fas fa-desk"></i> <span data-lang="amenity-desk">Katta ish stoli</span></li>
+                            <li><i class="fas fa-wifi"></i> <span data-lang="amenity-wifi">Tezkor Wi-Fi</span></li>
+                            <li><i class="fas fa-tv"></i> <span data-lang="amenity-tv">Smart TV</span></li>
+                        </ul>
+                        <button class="book-room-btn" data-lang="book-room">Band qilish</button>
+                    </div>
+                </div>
+
+                <div class="room-card" data-type="double" data-price="250000">
+                    <div class="room-image">
+                        <img src="2 xona.webp" alt="2 kishilik xona">
+                        <div class="room-badge" data-lang="room-double">2 kishilik</div>
+                    </div>
+                    <div class="room-info">
+                        <h3 data-lang="double-room-title">Komfort 2 kishilik xona</h3>
+                        <p class="room-price">250,000 <span data-lang="currency">so'm/oy</span></p>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-bed"></i> <span data-lang="amenity-beds">2 ta yotoq</span></li>
+                            <li><i class="fas fa-desk"></i> <span data-lang="amenity-desks">2 ta ish stoli</span></li>
+                            <li><i class="fas fa-wifi"></i> <span data-lang="amenity-wifi">Tezkor Wi-Fi</span></li>
+                            <li><i class="fas fa-snowflake"></i> <span data-lang="amenity-ac">Konditsioner</span></li>
+                        </ul>
+                        <button class="book-room-btn" data-lang="book-room">Band qilish</button>
+                    </div>
+                </div>
+
+                <div class="room-card" data-type="double" data-price="350000">
+                    <div class="room-image">
+                        <img src="deluxe.webp" alt="Deluxe 2 kishilik xona">
+                        <div class="room-badge deluxe-badge" data-lang="room-double">Deluxe</div>
+                    </div>
+                    <div class="room-info">
+                        <h3 data-lang="deluxe-double-title">Deluxe 2 kishilik xona</h3>
+                        <p class="room-price">350,000 <span data-lang="currency">so'm/oy</span></p>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-bed"></i> <span data-lang="amenity-beds">2 ta katta yotoq</span></li>
+                            <li><i class="fas fa-bath"></i> <span data-lang="amenity-bathroom">Shaxsiy hammom</span></li>
+                            <li><i class="fas fa-wifi"></i> <span data-lang="amenity-wifi">Tezkor Wi-Fi</span></li>
+                            <li><i class="fas fa-door-open"></i> <span data-lang="amenity-balcony">Balkon</span></li>
+                        </ul>
+                        <button class="book-room-btn" data-lang="book-room">Band qilish</button>
+                    </div>
+                </div>
+
+                <div class="room-card" data-type="triple" data-price="450000">
+                    <div class="room-image">
+                        <img src="3 kishi.jpg" alt="3 kishilik xona">
+                        <div class="room-badge" data-lang="room-triple">3 kishilik</div>
+                    </div>
+                    <div class="room-info">
+                        <h3 data-lang="triple-room-title">3 kishilik xona</h3>
+                        <p class="room-price">450,000 <span data-lang="currency">so'm/oy</span></p>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-bed"></i> <span data-lang="amenity-triple-beds">3 ta yotoq</span></li>
+                            <li><i class="fas fa-couch"></i> <span data-lang="amenity-common">Umumiy zona</span></li>
+                            <li><i class="fas fa-wifi"></i> <span data-lang="amenity-wifi">Tezkor Wi-Fi</span></li>
+                            <li><i class="fas fa-snowflake"></i> <span data-lang="amenity-ac">Konditsioner</span></li>
+                        </ul>
+                        <button class="book-room-btn" data-lang="book-room">Band qilish</button>
+                    </div>
+                </div>
+
+                <div class="room-card" data-type="group" data-price="600000">
+                    <div class="room-image">
+                        <img src="Guruh xonasi.jpg" alt="Guruh xonasi">
+                        <div class="room-badge group-badge" data-lang="room-group">Guruh uchun</div>
+                    </div>
+                    <div class="room-info">
+                        <h3 data-lang="group-room-title">Guruh xonasi (4 kishi)</h3>
+                        <p class="room-price">600,000 <span data-lang="currency">so'm/oy</span></p>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-bed"></i> <span data-lang="amenity-group-beds">4 ta yotoq</span></li>
+                            <li><i class="fas fa-couch"></i> <span data-lang="amenity-common">Umumiy zona</span></li>
+                            <li><i class="fas fa-wifi"></i> <span data-lang="amenity-wifi">Tezkor Wi-Fi</span></li>
+                            <li><i class="fas fa-snowflake"></i> <span data-lang="amenity-ac">Konditsioner</span></li>
+                        </ul>
+                        <button class="book-room-btn" data-lang="book-room">Band qilish</button>
+                    </div>
+                </div>
+
+                <div class="room-card" data-type="studio" data-price="800000">
+                    <div class="room-image">
+                        <img src="Studio xona.jpg" alt="Studio xona">
+                        <div class="room-badge studio-badge" data-lang="room-studio">Studio</div>
+                    </div>
+                    <div class="room-info">
+                        <h3 data-lang="studio-room-title">Studio xona</h3>
+                        <p class="room-price">800,000 <span data-lang="currency">so'm/oy</span></p>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-home"></i> <span data-lang="amenity-studio">Alohida kvartira</span></li>
+                            <li><i class="fas fa-utensils"></i> <span data-lang="amenity-kitchen">Mini oshxona</span></li>
+                            <li><i class="fas fa-wifi"></i> <span data-lang="amenity-wifi">Tezkor Wi-Fi</span></li>
+                            <li><i class="fas fa-bath"></i> <span data-lang="amenity-bathroom">Shaxsiy hammom</span></li>
+                        </ul>
+                        <button class="book-room-btn" data-lang="book-room">Band qilish</button>
+                    </div>
+                </div>
+
+                <div class="room-card" data-type="vip" data-price="1200000">
+                    <div class="room-image">
+                        <img src="VIP.jpg" alt="VIP xona">
+                        <div class="room-badge vip-badge" data-lang="room-vip">VIP</div>
+                    </div>
+                    <div class="room-info">
+                        <h3 data-lang="vip-room-title">VIP Suite</h3>
+                        <p class="room-price">1,200,000 <span data-lang="currency">so'm/oy</span></p>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-crown"></i> <span data-lang="amenity-luxury">Hashamatli jihozlar</span></li>
+                            <li><i class="fas fa-utensils"></i> <span data-lang="amenity-full-kitchen">To'liq oshxona</span></li>
+                            <li><i class="fas fa-spa"></i> <span data-lang="amenity-jacuzzi">Jakuzi</span></li>
+                            <li><i class="fas fa-concierge-bell"></i> <span data-lang="amenity-service">24/7 xizmat</span></li>
+                        </ul>
+                        <button class="book-room-btn" data-lang="book-room">Band qilish</button>
+                    </div>
+                </div>
+
+                <div class="room-card" data-type="penthouse" data-price="2000000">
+                    <div class="room-image">
+                        <img src="Penthouse.jpg" alt="Penthouse">
+                        <div class="room-badge penthouse-badge" data-lang="room-penthouse">Penthouse</div>
+                    </div>
+                    <div class="room-info">
+                        <h3 data-lang="penthouse-room-title">Penthouse Suite</h3>
+                        <p class="room-price">2,000,000 <span data-lang="currency">so'm/oy</span></p>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-building"></i> <span data-lang="amenity-panoramic">Panoramik ko'rinish</span></li>
+                            <li><i class="fas fa-home"></i> <span data-lang="amenity-apartment">2 xonali kvartira</span></li>
+                            <li><i class="fas fa-wine-glass"></i> <span data-lang="amenity-terrace">Teras</span></li>
+                            <li><i class="fas fa-car"></i> <span data-lang="amenity-parking">Shaxsiy parking</span></li>
+                        </ul>
+                        <button class="book-room-btn" data-lang="book-room">Band qilish</button>
+                    </div>
+                </div>
+
+                <div class="room-card" data-type="executive" data-price="3000000">
+                    <div class="room-image">
+                        <img src="Executive Suite.jpg" alt="Executive Suite">
+                        <div class="room-badge executive-badge" data-lang="room-executive">Executive</div>
+                    </div>
+                    <div class="room-info">
+                        <h3 data-lang="executive-room-title">Executive Suite</h3>
+                        <p class="room-price">3,000,000 <span data-lang="currency">so'm/oy</span></p>
+                        <ul class="room-amenities">
+                            <li><i class="fas fa-crown"></i> <span data-lang="amenity-presidential">Prezident darajasidagi xizmat</span></li>
+                            <li><i class="fas fa-home"></i> <span data-lang="amenity-three-room">3 xonali kvartira</span></li>
+                            <li><i class="fas fa-user-tie"></i> <span data-lang="amenity-butler">Shaxsiy xizmatchi</span></li>
+                            <li><i class="fas fa-helicopter"></i> <span data-lang="amenity-helipad">Vertolyot maydoni</span></li>
+                        </ul>
+                        <button class="book-room-btn" data-lang="book-room">Band qilish</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title" data-lang="services-title">Talabalar uchun xizmatlar</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3 data-lang="service-library-title">Kutubxona va o'quv xonalari</h3>
+                    <p data-lang="service-library-desc">24/7 ochiq kutubxona, jim o'quv xonalari va guruh ishi uchun xonalar</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3 data-lang="service-mentoring-title">Mentorlik dasturi</h3>
+                    <p data-lang="service-mentoring-desc">Tajribali mentorlar tomonidan qo'shimcha darslar va maslahatlar</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <h3 data-lang="service-transport-title">Transport xizmatlari</h3>
+                    <p data-lang="service-transport-desc">Metro va avtobus bekatlariga yaqin joylashuv, transport ma'lumotlari</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 data-lang="service-dining-title">Ovqatlanish xizmati</h3>
+                    <p data-lang="service-dining-desc">Zamonaviy oshxona, ovqat tayyorlash imkoniyati va kafe</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3 data-lang="service-fitness-title">Sport va dam olish</h3>
+                    <p data-lang="service-fitness-desc">Sport zali, o'yin xonalari va dam olish zonalari</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 data-lang="service-support-title">24/7 qo'llab-quvvatlash</h3>
+                    <p data-lang="service-support-desc">Doimo tayyor xizmat ko'rsatish va texnik yordam</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title" data-lang="about-title">Biz haqimizda</h2>
+                    <p data-lang="about-desc1">Student Hotel - bu talabalar uchun maxsus yaratilgan zamonaviy mehmonxona. Biz har bir talabaning o'qish davridagi ehtiyojlarini tushunib, qulay va arzon yashash sharoitini taqdim etamiz.</p>
+                    <p data-lang="about-desc2">2020-yilda tashkil etilgan mehmonxonamiz bugungi kunda 200 dan ortiq talabaga xizmat ko'rsatmoqda. Bizning maqsadimiz - har bir talabaga uyga o'xshash muhit yaratish.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label" data-lang="stat-students">Talabalar</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label" data-lang="stat-rooms">Xonalar</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4.8</span>
+                            <span class="stat-label" data-lang="stat-rating">Reyting</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="/placeholder.svg?height=400&width=500" alt="Hotel building">
+                </div>
+            </div>
+
+            <div class="location-map">
+                <h3 data-lang="location-title">Bizning joylashuvimiz</h3>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2996.5!2d69.2401!3d41.2995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDHCsDE3JzU4LjIiTiA2OcKwMTQnMjQuNCJF!5e0!3m2!1sen!2s!4v1234567890"
+                        width="100%" 
+                        height="300" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-lang="contact-title">Biz bilan bog'laning</h2>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-lang="contact-phone">Telefon</h4>
+                            <p>+998 90 123 45 67</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-lang="contact-email">Email</h4>
+                            <p>info@studenthotel.uz</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-lang="contact-address">Manzil</h4>
+                            <p data-lang="address">Toshkent sh., Yunusobod tumani, Amir Temur ko'chasi 108</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link telegram">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-link whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required>
+                            <label for="name" data-lang="form-name">Ismingiz</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" required>
+                            <label for="email" data-lang="form-email">Email</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" required>
+                            <label for="phone" data-lang="form-phone">Telefon</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" required></textarea>
+                            <label for="message" data-lang="form-message">Xabar</label>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn" data-lang="form-submit">Xabar yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 data-lang="booking-title">Xona band qilish</h2>
+            
+            <form id="booking-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="booking-name" required>
+                        <label for="booking-name" data-lang="booking-name">Ism Familiya</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="tel" id="booking-phone" required>
+                        <label for="booking-phone" data-lang="booking-phone">Telefon</label>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="email" id="booking-email" required>
+                        <label for="booking-email" data-lang="booking-email">Email</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select id="booking-room-type" required>
+                            <option value="" data-lang="booking-select-room">Xona turini tanlang</option>
+                            <option value="single" data-lang="booking-single">1 kishilik xona</option>
+                            <option value="double" data-lang="booking-double">2 kishilik xona</option>
+                            <option value="triple" data-lang="booking-triple">3 kishilik xona</option>
+                            <option value="group" data-lang="booking-group">Guruh xonasi</option>
+                            <option value="studio" data-lang="booking-studio">Studio xona</option>
+                            <option value="vip" data-lang="booking-vip">VIP Suite</option>
+                            <option value="penthouse" data-lang="booking-penthouse">Penthouse</option>
+                            <option value="executive" data-lang="booking-executive">Executive Suite</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="date" id="booking-checkin" required>
+                        <label for="booking-checkin" data-lang="booking-checkin">Kelish sanasi</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="number" id="booking-duration" min="1" max="12" required>
+                        <label for="booking-duration" data-lang="booking-duration">Qolish muddati (oy)</label>
+                    </div>
+                </div>
+
+                <div class="payment-methods">
+                    <h3 data-lang="payment-title">To'lov usuli</h3>
+                    <div class="payment-options">
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="payme">
+                            <span class="payment-logo">Payme</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="click">
+                            <span class="payment-logo">Click</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="uzcard">
+                            <span class="payment-logo">Uzcard</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="visa">
+                            <span class="payment-logo">Visa</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="booking-summary">
+                    <div class="summary-item">
+                        <span data-lang="summary-room">Xona:</span>
+                        <span id="summary-room-type">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span data-lang="summary-duration">Muddat:</span>
+                        <span id="summary-duration">-</span>
+                    </div>
+                    <div class="summary-item total">
+                        <span data-lang="summary-total">Jami:</span>
+                        <span id="summary-total">0 so'm</span>
+                    </div>
+                </div>
+                
+                <button type="submit" class="booking-submit-btn" data-lang="booking-submit">Band qilish va to'lash</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Chat Widget -->
+    <div id="chat-widget" class="chat-widget">
+        <div class="chat-toggle" id="chat-toggle">
+            <i class="fas fa-comments"></i>
+        </div>
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <h4 data-lang="chat-title">Onlayn yordam</h4>
+                <button class="chat-close" id="chat-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message">
+                    <span data-lang="chat-welcome">Salom! Sizga qanday yordam bera olaman?</span>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chat-input-field" placeholder="Xabar yozing...">
+                <button id="chat-send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

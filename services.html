@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xizmatlar - Student Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+     Navigation 
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Student Hotel</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" data-lang="nav-home">Bosh sahifa</a></li>
+                <li><a href="rooms.html" data-lang="nav-rooms">Xonalar</a></li>
+                <li><a href="services.html" class="active" data-lang="nav-services">Xizmatlar</a></li>
+                <li><a href="about.html" data-lang="nav-about">Biz haqimizda</a></li>
+                <li><a href="contact.html" data-lang="nav-contact">Kontaktlar</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <select id="language-selector" class="language-select">
+                    <option value="uz">O'zbekcha</option>
+                    <option value="ru">Русский</option>
+                    <option value="en">English</option>
+                </select>
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="cta-button" data-lang="book-now">Joy band qilish</button>
+                <button class="login-btn" data-lang="login">Kirish</button>
+            </div>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+     Services Section 
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title" data-lang="services-title">Talabalar uchun xizmatlar</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3 data-lang="service-library-title">Kutubxona va o'quv xonalari</h3>
+                    <p data-lang="service-library-desc">24/7 ochiq kutubxona, jim o'quv xonalari va guruh ishi uchun xonalar</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3 data-lang="service-mentoring-title">Mentorlik dasturi</h3>
+                    <p data-lang="service-mentoring-desc">Tajribali mentorlar tomonidan qo'shimcha darslar va maslahatlar</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <h3 data-lang="service-transport-title">Transport xizmatlari</h3>
+                    <p data-lang="service-transport-desc">Metro va avtobus bekatlariga yaqin joylashuv, transport ma'lumotlari</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 data-lang="service-dining-title">Ovqatlanish xizmati</h3>
+                    <p data-lang="service-dining-desc">Zamonaviy oshxona, ovqat tayyorlash imkoniyati va kafe</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3 data-lang="service-fitness-title">Sport va dam olish</h3>
+                    <p data-lang="service-fitness-desc">Sport zali, o'yin xonalari va dam olish zonalari</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 data-lang="service-support-title">24/7 qo'llab-quvvatlash</h3>
+                    <p data-lang="service-support-desc">Doimo tayyor xizmat ko'rsatish va texnik yordam</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
